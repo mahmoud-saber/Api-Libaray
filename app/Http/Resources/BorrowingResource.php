@@ -23,7 +23,7 @@ class BorrowingResource extends JsonResource
             'due_date' => $this->due_date,
             'returned_date' => $this->returned_date,
             'status' => $this->status,
-            'created_at' => $this->created_at,
+            'created_at' => $this->created_at, 
             'updated_at' => $this->updated_at,
         ];
     }
